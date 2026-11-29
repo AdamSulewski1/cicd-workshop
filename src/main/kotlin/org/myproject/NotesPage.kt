@@ -29,7 +29,7 @@ import kotlinx.html.title
 import kotlinx.html.unsafe
 
 /** Change this in Phase A4 to see a new version roll out. */
-const val PAGE_TITLE = "CI/CD Workshop Notes v2"
+const val PAGE_TITLE = "CI/CD Workshop Notes v3 (Jib)"
 
 /** The HTML page with plain forms. Every form POST redirects back to the page. */
 fun Route.notesPage(repo: NoteRepository, info: AppInfo) {
